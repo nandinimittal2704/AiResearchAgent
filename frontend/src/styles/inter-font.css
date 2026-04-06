@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* Inter Font Base */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+/* Professional Typography Classes */
+.text-inter-light { font-family: 'Inter', sans-serif; font-weight: 300; }
+.text-inter { font-family: 'Inter', sans-serif; font-weight: 400; }
+.text-inter-medium { font-family: 'Inter', sans-serif; font-weight: 500; }
+.text-inter-semibold { font-family: 'Inter', sans-serif; font-weight: 600; }
+.text-inter-bold { font-family: 'Inter', sans-serif; font-weight: 700; }
+.text-inter-extrabold { font-family: 'Inter', sans-serif; font-weight: 800; }
+.text-inter-black { font-family: 'Inter', sans-serif; font-weight: 900; }
+
+/* Professional Text Sizes */
+.text-xs-professional { font-size: 0.75rem; line-height: 1rem; }
+.text-sm-professional { font-size: 0.875rem; line-height: 1.25rem; }
+.text-base-professional { font-size: 1rem; line-height: 1.5rem; }
+.text-lg-professional { font-size: 1.125rem; line-height: 1.75rem; }
+.text-xl-professional { font-size: 1.25rem; line-height: 1.75rem; }
+.text-2xl-professional { font-size: 1.5rem; line-height: 2rem; }
+.text-3xl-professional { font-size: 1.875rem; line-height: 2.25rem; }
+.text-4xl-professional { font-size: 2.25rem; line-height: 2.5rem; }
+
+/* Professional Spacing */
+.leading-tight-professional { line-height: 1.25; }
+.leading-normal-professional { line-height: 1.5; }
+.leading-relaxed-professional { line-height: 1.75; }
+.leading-loose-professional { line-height: 2; }
+
+/* Professional Letter Spacing */
+.tracking-tight-professional { letter-spacing: -0.025em; }
+.tracking-normal-professional { letter-spacing: 0; }
+.tracking-wide-professional { letter-spacing: 0.025em; }
+.tracking-wider-professional { letter-spacing: 0.05em; }
+.tracking-widest-professional { letter-spacing: 0.1em; }

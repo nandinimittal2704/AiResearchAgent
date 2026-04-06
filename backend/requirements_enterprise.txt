@@ -1,0 +1,40 @@
+# Enterprise Autonomous AI Research Agent Requirements
+# Production-ready dependencies with version pinning
+
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# LangGraph & LangChain
+langgraph==0.0.26
+langchain==0.1.0
+langchain-google-genai==0.0.6
+
+# External APIs
+tavily-python==0.3.3
+
+# HTTP & Async
+requests==2.31.0
+aiohttp==3.9.1
+sse-starlette==1.6.5
+python-multipart==0.0.6
+
+# Rate Limiting & Security
+slowapi==0.1.9
+
+# Data Processing
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# System Monitoring
+psutil==5.9.6
+
+# Development & Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Logging Enhancement
+structlog==23.2.0
