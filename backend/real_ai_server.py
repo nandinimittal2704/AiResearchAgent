@@ -20,9 +20,6 @@ def after_request(response):
     response.headers.add('Access-Control-Allow-Methods', 'GET,PUT,POST,DELETE,OPTIONS')
     return response
 
-# API Keys
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyB96Qd1O1mHhoy22Iywez4g_AAR2E79xiw")
-TAVILY_API_KEY = os.getenv("TAVILY_API_KEY", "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")
 
 # Real web search using Tavily API
 def real_search(query, max_results=10):
